@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="650" viewBox="0 0 1400 650" role="img" aria-labelledby="title desc">
+  <title id="title">Mecanum strafe drift correction</title>
+  <desc id="desc">Observed 0.17 meter body x drift and feedforward with IMU EKF correction</desc>
+  <defs><marker id="blue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#2867e8"/></marker></defs>
+  <rect width="1400" height="650" rx="28" fill="#f5f8fc"/>
+  <text x="64" y="70" fill="#14253b" font-family="Inter, Pretendard, Arial, sans-serif" font-size="32" font-weight="800">Mecanum Strafe Drift</text>
+  <text x="64" y="104" fill="#6c7d91" font-family="Inter, Pretendard, Arial, sans-serif" font-size="18">1.0m 횡이동에서 관찰된 body-x 결합 오차를 방향별 feedforward로 대응</text>
+  <g font-family="Inter, Pretendard, Arial, sans-serif">
+    <rect x="64" y="146" width="850" height="420" rx="24" fill="#fff" stroke="#d7e0ea" stroke-width="2"/>
+    <g stroke="#dce5ee" stroke-width="1"><path d="M134 206 H844"/><path d="M134 276 H844"/><path d="M134 346 H844"/><path d="M134 416 H844"/><path d="M134 486 H844"/><path d="M204 186 V526"/><path d="M304 186 V526"/><path d="M404 186 V526"/><path d="M504 186 V526"/><path d="M604 186 V526"/><path d="M704 186 V526"/><path d="M804 186 V526"/></g>
+    <path d="M180 450 C360 450 560 451 790 450" fill="none" stroke="#6f7e8d" stroke-width="12" stroke-linecap="round"/>
+    <path d="M180 450 C360 448 565 430 790 330" fill="none" stroke="#ef4444" stroke-width="10" stroke-linecap="round"/>
+    <path d="M180 450 C360 450 565 449 790 432" fill="none" stroke="#2867e8" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="180" cy="450" r="16" fill="#14253b"/>
+    <text x="180" y="494" text-anchor="middle" fill="#41566c" font-size="15" font-weight="700">START</text>
+    <text x="792" y="306" fill="#d72f2f" font-size="20" font-weight="800">+0.17m</text>
+    <path d="M814 330 V450" stroke="#ef4444" stroke-width="3" stroke-dasharray="8 7"/>
+    <path d="M804 340 L814 327 L824 340" fill="none" stroke="#ef4444" stroke-width="3"/>
+    <path d="M804 440 L814 453 L824 440" fill="none" stroke="#ef4444" stroke-width="3"/>
+    <g transform="translate(152 172)"><rect width="138" height="38" rx="19" fill="#eef2f6"/><text x="69" y="25" text-anchor="middle" fill="#5b6c7c" font-size="14">target path</text><rect x="154" width="150" height="38" rx="19" fill="#fff0f0"/><text x="229" y="25" text-anchor="middle" fill="#d93434" font-size="14">before</text><rect x="320" width="164" height="38" rx="19" fill="#eef4ff"/><text x="402" y="25" text-anchor="middle" fill="#2867e8" font-size="14">corrected trend</text></g>
+
+    <rect x="968" y="146" width="368" height="420" rx="24" fill="#0f2138"/>
+    <text x="1010" y="196" fill="#fff" font-size="22" font-weight="800">Correction Strategy</text>
+    <rect x="1010" y="232" width="284" height="78" rx="17" fill="#18324e"/>
+    <text x="1034" y="263" fill="#7fb0ff" font-size="16" font-weight="800">1 · DIRECTIONAL FEEDFORWARD</text>
+    <text x="1034" y="289" fill="#c2d3e5" font-size="15">좌우 횡이동 보정을 분리</text>
+    <rect x="1010" y="326" width="284" height="78" rx="17" fill="#18324e"/>
+    <text x="1034" y="357" fill="#7fb0ff" font-size="16" font-weight="800">2 · HEADING FUSION</text>
+    <text x="1034" y="383" fill="#c2d3e5" font-size="15">IMU와 EKF로 회전 누적 억제</text>
+    <rect x="1010" y="420" width="284" height="78" rx="17" fill="#18324e"/>
+    <text x="1034" y="451" fill="#7fb0ff" font-size="16" font-weight="800">3 · REAL-TO-SIM</text>
+    <text x="1034" y="477" fill="#c2d3e5" font-size="15">실차 기록으로 반복 튜닝</text>
+  </g>
+  <text x="700" y="610" text-anchor="middle" fill="#718297" font-family="Inter, Pretendard, Arial, sans-serif" font-size="16">보정 후 잔차 수치는 동일 조건의 공개 로그가 없어 별도로 주장하지 않습니다.</text>
+</svg>

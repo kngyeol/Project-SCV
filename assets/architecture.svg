@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">SCV system architecture and personal scope</title>
+  <desc id="desc">Natural language command to navigation, alignment and manipulation architecture</desc>
+  <defs><marker id="o" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#ff6b2c"/></marker><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#9aa6b2"/></marker></defs>
+  <rect width="1400" height="760" rx="28" fill="#fbfaf9"/>
+  <text x="64" y="72" fill="#231d1b" font-family="Inter, Pretendard, Arial, sans-serif" font-size="34" font-weight="800">System Architecture &amp; My Scope</text>
+  <text x="64" y="108" fill="#746964" font-family="Inter, Pretendard, Arial, sans-serif" font-size="18">주황색은 담당 영역, 회색은 전체 흐름을 이해하기 위한 팀 공통 영역</text>
+  <g font-family="Inter, Pretendard, Arial, sans-serif">
+    <rect x="64" y="174" width="214" height="120" rx="22" fill="#f0eeec" stroke="#c8c2be" stroke-width="2"/>
+    <text x="171" y="220" text-anchor="middle" fill="#504743" font-size="22" font-weight="800">User Command</text>
+    <text x="171" y="254" text-anchor="middle" fill="#827772" font-size="15">app · voice · intent</text>
+    <rect x="352" y="150" width="250" height="168" rx="24" fill="#f0eeec" stroke="#c8c2be" stroke-width="2"/>
+    <text x="477" y="202" text-anchor="middle" fill="#504743" font-size="22" font-weight="800">Task Planner</text>
+    <text x="477" y="236" text-anchor="middle" fill="#827772" font-size="15">intent → ordered tasks</text>
+    <rect x="397" y="262" width="160" height="34" rx="10" fill="#e4e0dd"/><text x="477" y="284" text-anchor="middle" fill="#706660" font-size="14">team context</text>
+    <rect x="684" y="134" width="260" height="200" rx="24" fill="#ff6b2c"/>
+    <text x="814" y="184" text-anchor="middle" fill="#fff" font-size="23" font-weight="800">Drive Bridge</text>
+    <text x="814" y="218" text-anchor="middle" fill="#ffe0d2" font-size="15">task → ROS command</text>
+    <rect x="724" y="250" width="180" height="46" rx="13" fill="#e9551b"/>
+    <text x="814" y="279" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">MY SCOPE</text>
+    <rect x="1034" y="134" width="302" height="200" rx="24" fill="#fff5ee" stroke="#ff6b2c" stroke-width="3"/>
+    <text x="1185" y="184" text-anchor="middle" fill="#a43f18" font-size="23" font-weight="800">Motion Coordinator</text>
+    <text x="1185" y="218" text-anchor="middle" fill="#9e6048" font-size="15">priority · timeout · cancel · stop</text>
+    <rect x="1095" y="250" width="180" height="46" rx="13" fill="#ffe1d2"/>
+    <text x="1185" y="279" text-anchor="middle" fill="#b3471d" font-size="15" font-weight="700">MY SCOPE</text>
+    <path d="M278 234 H342" stroke="#9aa6b2" stroke-width="4" marker-end="url(#g)"/>
+    <path d="M602 234 H674" stroke="#ff6b2c" stroke-width="4" marker-end="url(#o)"/>
+    <path d="M944 234 H1024" stroke="#ff6b2c" stroke-width="4" marker-end="url(#o)"/>
+
+    <rect x="64" y="422" width="1272" height="250" rx="28" fill="#fff" stroke="#ded8d4" stroke-width="2"/>
+    <text x="98" y="462" fill="#7d6f69" font-size="16" font-weight="800" letter-spacing="2">ROS2 RUNTIME</text>
+    <rect x="106" y="500" width="260" height="120" rx="20" fill="#fff5ee" stroke="#ff6b2c" stroke-width="2"/>
+    <text x="236" y="545" text-anchor="middle" fill="#a43f18" font-size="22" font-weight="800">Navigation</text>
+    <text x="236" y="578" text-anchor="middle" fill="#9e6048" font-size="15">Nav2 · localization · path</text>
+    <text x="236" y="605" text-anchor="middle" fill="#c04b1d" font-size="13" font-weight="700">MY SCOPE</text>
+    <rect x="422" y="500" width="260" height="120" rx="20" fill="#f4f2f1" stroke="#c8c2be"/>
+    <text x="552" y="545" text-anchor="middle" fill="#504743" font-size="22" font-weight="800">Vision Alignment</text>
+    <text x="552" y="578" text-anchor="middle" fill="#827772" font-size="15">object-relative alignment</text>
+    <rect x="738" y="500" width="260" height="120" rx="20" fill="#f4f2f1" stroke="#c8c2be"/>
+    <text x="868" y="545" text-anchor="middle" fill="#504743" font-size="22" font-weight="800">Manipulation</text>
+    <text x="868" y="578" text-anchor="middle" fill="#827772" font-size="15">robot arm runtime</text>
+    <rect x="1054" y="500" width="240" height="120" rx="20" fill="#fff5ee" stroke="#ff6b2c" stroke-width="2"/>
+    <text x="1174" y="545" text-anchor="middle" fill="#a43f18" font-size="22" font-weight="800">Base &amp; State</text>
+    <text x="1174" y="578" text-anchor="middle" fill="#9e6048" font-size="15">cmd · odom · IMU · EKF</text>
+    <text x="1174" y="605" text-anchor="middle" fill="#c04b1d" font-size="13" font-weight="700">MY SCOPE</text>
+    <path d="M1185 334 V388 H236 V490" fill="none" stroke="#ff6b2c" stroke-width="4" marker-end="url(#o)"/>
+    <path d="M1185 388 H552 V490" fill="none" stroke="#9aa6b2" stroke-width="3" stroke-dasharray="8 7" marker-end="url(#g)"/>
+    <path d="M1185 388 H868 V490" fill="none" stroke="#9aa6b2" stroke-width="3" stroke-dasharray="8 7" marker-end="url(#g)"/>
+    <path d="M236 620 V646 H1174 V630" fill="none" stroke="#ff6b2c" stroke-width="3" stroke-dasharray="8 7" marker-end="url(#o)"/>
+  </g>
+  <text x="64" y="718" fill="#8a7f79" font-family="Inter, Pretendard, Arial, sans-serif" font-size="16">Internal module names, topic names and configuration values are omitted.</text>
+</svg>

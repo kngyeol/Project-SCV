@@ -1,0 +1,14 @@
+.DS_Store
+*.env
+.env*
+*.log
+*.bag
+*.db
+*.sqlite*
+*.key
+*.pem
+*.onnx
+*.engine
+*.pt
+*.pth
+*.zip

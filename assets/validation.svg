@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="470" viewBox="0 0 1400 470" role="img" aria-labelledby="title desc">
+  <title id="title">SCV real to sim SILS validation flow</title>
+  <desc id="desc">Real vehicle logs feed simulation and repeated SILS route validation</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#ff6b2c"/></marker></defs>
+  <rect width="1400" height="470" rx="28" fill="#151116"/>
+  <text x="64" y="70" fill="#fffaf6" font-family="Inter, Pretendard, Arial, sans-serif" font-size="32" font-weight="800">Real-to-Sim Validation</text>
+  <text x="64" y="104" fill="#bca9a0" font-family="Inter, Pretendard, Arial, sans-serif" font-size="18">실차 기록을 반복 가능한 SILS 입력으로 변환</text>
+  <g transform="translate(70 164)" font-family="Inter, Pretendard, Arial, sans-serif">
+    <g><rect width="242" height="166" rx="22" fill="#251d21" stroke="#7d5140"/><text x="28" y="43" fill="#ff9a68" font-size="16" font-weight="800">REAL WORLD</text><text x="28" y="85" fill="#fff" font-size="23" font-weight="800">실차 주행 기록</text><text x="28" y="118" fill="#b9a59d" font-size="15">map · odom · IMU</text><text x="28" y="144" fill="#b9a59d" font-size="15">command · timing</text></g>
+    <g transform="translate(342)"><rect width="242" height="166" rx="22" fill="#ff6b2c"/><text x="28" y="43" fill="#ffe0d2" font-size="16" font-weight="800">REPRODUCE</text><text x="28" y="85" fill="#fff" font-size="23" font-weight="800">rosbag 정리</text><text x="28" y="118" fill="#ffe5d9" font-size="15">조건과 입력 고정</text><text x="28" y="144" fill="#ffe5d9" font-size="15">재현 가능한 scenario</text></g>
+    <g transform="translate(684)"><rect width="242" height="166" rx="22" fill="#251d21" stroke="#7d5140"/><text x="28" y="43" fill="#ff9a68" font-size="16" font-weight="800">SIMULATE</text><text x="28" y="85" fill="#fff" font-size="23" font-weight="800">SILS 반복 실행</text><text x="28" y="118" fill="#b9a59d" font-size="15">route · controller</text><text x="28" y="144" fill="#b9a59d" font-size="15">state transition</text></g>
+    <g transform="translate(1026)"><rect width="242" height="166" rx="22" fill="#fff4ee" stroke="#ff6b2c" stroke-width="2"/><text x="28" y="43" fill="#b64317" font-size="16" font-weight="800">RESULT</text><text x="28" y="88" fill="#8d3212" font-size="34" font-weight="900">5 / 5</text><text x="28" y="122" fill="#9f6048" font-size="15">start → water route</text><text x="28" y="146" fill="#9f6048" font-size="14">SILS only</text></g>
+    <path d="M242 83 H332" stroke="#ff6b2c" stroke-width="4" marker-end="url(#a)"/><path d="M584 83 H674" stroke="#ff6b2c" stroke-width="4" marker-end="url(#a)"/><path d="M926 83 H1016" stroke="#ff6b2c" stroke-width="4" marker-end="url(#a)"/>
+  </g>
+  <text x="700" y="400" text-anchor="middle" fill="#b7a49c" font-family="Inter, Pretendard, Arial, sans-serif" font-size="17">5/5는 특정 시뮬레이션 경로 결과이며 실차 성공률이 아닙니다.</text>
+</svg>
